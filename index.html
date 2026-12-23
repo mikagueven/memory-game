@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory - Web Engineering</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body class="theme-12">
+    <header class="site-header">
+      <h1 class="site-title">Memory</h1>
+      <p class="site-subtitle">
+        Wähle eine Themenwelt und finde alle zusammengehörenden Paare.
+      </p>
+      <button
+        type="button"
+        id="music-btn"
+        class="btn btn-secondary music-btn"
+        aria-pressed="false"
+      >
+        Musik: Aus
+      </button>
+    </header>
+
+    <main class="page-main">
+      <!-- Ansicht 1: Startseite -->
+      <section id="start-view" class="panel">
+        <h2>Willkommen!</h2>
+        <form id="start-form">
+          <div class="field-group">
+            <label for="player-name" class="field-label">Dein Name:</label>
+            <input
+              type="text"
+              id="player-name"
+              name="player-name"
+              class="text-input"
+              placeholder="z. B. Mika"
+              maxlength="20"
+              required
+            />
+          </div>
+
+          <fieldset class="theme-fieldset">
+            <legend class="field-label">Thema &amp; Schwierigkeit:</legend>
+
+            <div class="theme-option option-12 selected">
+              <input
+                type="radio"
+                id="level-12"
+                name="card-count"
+                value="12"
+                checked
+              />
+              <label for="level-12"
+                ><strong>Tiere</strong> - 12 Karten (Leicht)</label
+              >
+            </div>
+
+            <div class="theme-option option-16">
+              <input type="radio" id="level-16" name="card-count" value="16" />
+              <label for="level-16"
+                ><strong>Städte &amp; Wahrzeichen</strong> - 16 Karten
+                (Mittel)</label
+              >
+            </div>
+
+            <div class="theme-option option-20">
+              <input type="radio" id="level-20" name="card-count" value="20" />
+              <label for="level-20"
+                ><strong>Weltall &amp; Planeten</strong> - 20 Karten
+                (Schwer)</label
+              >
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn-primary">Spiel starten</button>
+          <p id="load-error" class="error-note hidden" role="alert"></p>
+        </form>
+      </section>
+
+      <!-- Ansicht 2: Spielfeld -->
+      <section id="game-view" class="game-section hidden">
+        <div class="status-bar" aria-live="polite">
+          <div class="stat-box">
+            <span class="stat-label">Spieler</span>
+            <strong id="display-name"></strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Thema</span>
+            <strong id="display-theme"></strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Runde</span>
+            <strong id="display-round" class="mono">0</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Paare</span>
+            <strong id="display-pairs" class="mono">0 / 6</strong>
+          </div>
+        </div>
+
+        <p id="easter-egg-note" class="egg-note hidden" aria-live="polite">
+          DHBW-Spickmodus: Kurz alle Karten aufgedeckt!
+        </p>
+
+        <div id="game-board" class="memory-grid"></div>
+
+        <button type="button" id="back-btn" class="btn btn-secondary">
+          Zurück zum Start
+        </button>
+      </section>
+
+      <!-- Ansicht 3: Spielende & Bestenliste -->
+      <section id="win-view" class="panel win-panel hidden">
+        <h2>Geschafft!</h2>
+        <p id="win-message" class="win-message"></p>
+
+        <h3 id="highscore-title">Bestenliste</h3>
+        <table class="highscore-table">
+          <thead>
+            <tr>
+              <th scope="col">Platz</th>
+              <th scope="col">Name</th>
+              <th scope="col">Karten</th>
+              <th scope="col">Runden</th>
+            </tr>
+          </thead>
+          <tbody id="highscore-body"></tbody>
+        </table>
+
+        <button type="button" id="restart-btn" class="btn btn-primary">
+          Nochmal spielen
+        </button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Web Engineering 1 - Fallstudie Memory</p>
+
+      <details class="credits-box">
+        <summary>Quellen &amp; Lizenzen</summary>
+        <div class="credits-panel">
+          <p class="credits-note">
+            <strong>Hinweis:</strong> Alle Kartenbilder wurden für diese Web-App
+            auf <strong>400 × 400 px</strong> zugeschnitten und skaliert.
+          </p>
+          <div id="credits-container"></div>
+        </div>
+      </details>
+    </footer>
+  </body>
+</html>

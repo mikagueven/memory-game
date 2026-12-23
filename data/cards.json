@@ -1,0 +1,253 @@
+{
+  "menuMusic": {
+    "title": "LA14",
+    "file": "audio/menu.mp3",
+    "author": "Moby",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Moby_-_LA14.mp3"
+  },
+  "soundEffects": {
+    "match": {
+      "title": "Chime (1) Sample.wav",
+      "file": "audio/right.wav",
+      "author": "UnKnownrNone",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Chime_(1)_Sample.wav"
+    },
+    "wrong": {
+      "title": "Dull Thud",
+      "file": "audio/wrong.ogx",
+      "author": "gregoryweir",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Dull_thud.ogg"
+    }
+  },
+  "12": {
+    "theme": "Tiere",
+    "music": {
+      "title": "forest ambience",
+      "file": "audio/djungle.ogx",
+      "author": "nille",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:20090610_0_ambience.ogg"
+    },
+    "cards": [
+      {
+        "id": 1,
+        "name": "Hund",
+        "image": "images/tiere/dog.jpg",
+        "author": "Taro zarau",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/35326547@N08/28427180663"
+      },
+      {
+        "id": 2,
+        "name": "Katze",
+        "image": "images/tiere/cat.jpg",
+        "author": "Krys Fisher",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/181963205@N02/48047088332"
+      },
+      {
+        "id": 3,
+        "name": "Bär",
+        "image": "images/tiere/bear.jpg",
+        "author": "Ron Meijer",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/149652219@N02/48783448478"
+      },
+      {
+        "id": 4,
+        "name": "Löwe",
+        "image": "images/tiere/lion.jpg",
+        "author": "Make it Kenya",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/132740829@N02/24251315866"
+      },
+      {
+        "id": 5,
+        "name": "Giraffe",
+        "image": "images/tiere/giraffe.jpg",
+        "author": "Make it Kenya",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/132740829@N02/20298605323"
+      },
+      {
+        "id": 6,
+        "name": "Fuchs",
+        "image": "images/tiere/fox.jpg",
+        "author": "Grand Teton",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/144302732@N07/53503061556"
+      }
+    ]
+  },
+  "16": {
+    "theme": "Städte & Wahrzeichen",
+    "music": {
+      "title": "Cars passing over bridge.ogg",
+      "file": "audio/city.ogx",
+      "author": "Dsw4",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Cars_passing_over_bridge.ogg"
+    },
+    "cards": [
+      {
+        "id": 7,
+        "name": "Mannheimer Wasserturm",
+        "image": "images/staedte/mannheim.jpg",
+        "author": "Immanuel Giel",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Wasserturm_in_Mannheim_03.jpg"
+      },
+      {
+        "id": 8,
+        "name": "Eiffelturm",
+        "image": "images/staedte/paris.jpg",
+        "author": "NonOmnisMoriar",
+        "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+        "source": "https://commons.wikimedia.org/wiki/File:Eiffel_tower_from_trocadero.jpg"
+      },
+      {
+        "id": 9,
+        "name": "Kolosseum",
+        "image": "images/staedte/italy.jpg",
+        "author": "Wilfredor",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg"
+      },
+      {
+        "id": 10,
+        "name": "Brandenburger Tor",
+        "image": "images/staedte/germany.jpg",
+        "author": "Griffindor",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_Berlin_2005.jpg#filehistory"
+      },
+      {
+        "id": 11,
+        "name": "Freiheitsstatue",
+        "image": "images/staedte/usa.jpg",
+        "author": "Ombrellino brain",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_-_New_York_-_April_2024.jpg"
+      },
+      {
+        "id": 12,
+        "name": "Big Ben",
+        "image": "images/staedte/uk.jpg",
+        "author": "Captain Raju",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Big_Ben_in_2025.13.jpg"
+      },
+      {
+        "id": 13,
+        "name": "Taj Mahal",
+        "image": "images/staedte/india.jpg",
+        "author": "Wrdsmth~commonswiki",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Tajmahal.JPG"
+      },
+      {
+        "id": 14,
+        "name": "Sydney Opera House",
+        "image": "images/staedte/australia.jpg",
+        "author": "Unknown Author",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_(2017).jpg"
+      }
+    ]
+  },
+  "20": {
+    "theme": "Weltall & Planeten",
+    "music": {
+      "title": "Terminus Void - Inception (Dystopian Cyberpunk Space Ambient Music similar to Blade Runner soundtrack music)",
+      "file": "audio/space.ogx",
+      "author": "Terminus Void",
+      "license": "Creative Commons Attribution 3.0 Unported",
+      "source": "https://commons.wikimedia.org/wiki/File:Terminus_Void_-_Inception_(Dystopian_Cyberpunk_Space_Ambient_Music_similar_to_Blade_Runner_soundtrack_music).opus"
+    },
+    "cards": [
+      {
+        "id": 15,
+        "name": "Sonne",
+        "image": "images/weltall/sun.jpg",
+        "author": "NASA/SDO (AIA)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+      },
+      {
+        "id": 16,
+        "name": "Merkur",
+        "image": "images/weltall/mercury.jpg",
+        "author": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg"
+      },
+      {
+        "id": 17,
+        "name": "Venus",
+        "image": "images/weltall/venus.jpg",
+        "author": "NASA/JPL-Caltech",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg"
+      },
+      {
+        "id": 18,
+        "name": "Erde",
+        "image": "images/weltall/earth.jpg",
+        "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
+      },
+      {
+        "id": 19,
+        "name": "Mond",
+        "image": "images/weltall/moon.jpg",
+        "author": "NASA",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Moon_close-up_by_NASA_(Unsplash).jpg"
+      },
+      {
+        "id": 20,
+        "name": "Mars",
+        "image": "images/weltall/mars.jpg",
+        "author": "NASA picture, derivative work: Lošmi (talk)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris_EDIT.jpg"
+      },
+      {
+        "id": 21,
+        "name": "Jupiter",
+        "image": "images/weltall/jupiter.jpg",
+        "author": "NASA/JPL-Caltech/SwRI/MSSS",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Massive_Beauty_(Jupiter)_by_NASA.jpg"
+      },
+      {
+        "id": 22,
+        "name": "Saturn",
+        "image": "images/weltall/saturn.jpg",
+        "author": "NASA / JPL / Space Science Institute",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox_(rot45).jpg"
+      },
+      {
+        "id": 23,
+        "name": "Uranus",
+        "image": "images/weltall/uranus.jpg",
+        "author": "NASA",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Uranus_-_Voyager_2.jpg"
+      },
+      {
+        "id": 24,
+        "name": "Neptun",
+        "image": "images/weltall/neptune.jpg",
+        "author": "NASA",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg"
+      }
+    ]
+  }
+}
